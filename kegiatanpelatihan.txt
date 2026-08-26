@@ -2,3 +2,6 @@ Acikiwir
 Kegiatan PBL
 - Hari pertama latihan Git
 - Hari kedua Latihan HTML 
+- Hari ketiga latihan CSS
+- Hari keempat Latihan JS
+- Hari kelima Latihan
